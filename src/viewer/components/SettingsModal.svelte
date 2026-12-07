@@ -513,9 +513,9 @@
           <div class="data-action">
             <div class="data-action-info">
               <span class="data-action-title">Import Help</span>
-              <span class="data-action-desc"
-                >Learn how to import exported workouts into Zwift, Garmin, TrainerRoad, and more.</span
-              >
+              <span class="data-action-desc">
+                Learn how to import exported workouts into Zwift, Garmin, TrainerRoad, and more.
+              </span>
             </div>
             <button class="data-btn help" onclick={onOpenImportHelp}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -534,9 +534,9 @@
           <div class="data-action">
             <div class="data-action-info">
               <span class="data-action-title">Export Backup</span>
-              <span class="data-action-desc"
-                >Download a file containing all your data. Keep it somewhere safe.</span
-              >
+              <span class="data-action-desc">
+                Download a file containing all your data. Keep it somewhere safe.
+              </span>
             </div>
             <button class="data-btn export" onclick={exportData}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -551,9 +551,9 @@
           <div class="data-action">
             <div class="data-action-info">
               <span class="data-action-title">Import Backup</span>
-              <span class="data-action-desc"
-                >Restore from a backup file. This will replace your current data.</span
-              >
+              <span class="data-action-desc">
+                Restore from a backup file. This will replace your current data.
+              </span>
             </div>
             <button class="data-btn import" onclick={handleImportClick}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -584,9 +584,9 @@
           <div class="data-action danger">
             <div class="data-action-info">
               <span class="data-action-title">Clear All Data</span>
-              <span class="data-action-desc"
-                >Delete everything and start fresh. This cannot be undone.</span
-              >
+              <span class="data-action-desc">
+                Delete everything and start fresh. This cannot be undone.
+              </span>
             </div>
             <button class="data-btn danger" onclick={clearAllData}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -622,15 +622,19 @@
                 href="https://felixrieseberg.com"
                 target="_blank"
                 rel="noopener"
-                class="author-link">felixrieseberg.com</a
+                class="author-link"
               >
+                felixrieseberg.com
+              </a>
               <span class="author-separator">·</span>
               <a
                 href="https://twitter.com/felixrieseberg"
                 target="_blank"
                 rel="noopener"
-                class="author-link">@felixrieseberg</a
+                class="author-link"
               >
+                @felixrieseberg
+              </a>
             </div>
           </div>
         </div>
