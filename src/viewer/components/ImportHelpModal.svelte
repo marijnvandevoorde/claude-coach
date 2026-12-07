@@ -313,9 +313,9 @@
             </h4>
             <ol class="step-list">
               <li>
-                Go to <a href="https://connect.garmin.com" target="_blank" rel="noopener"
-                  >connect.garmin.com</a
-                > and sign in
+                Go to <a href="https://connect.garmin.com" target="_blank" rel="noopener">
+                  connect.garmin.com
+                </a> and sign in
               </li>
               <li>
                 Click <strong>"Training"</strong> in the left menu
