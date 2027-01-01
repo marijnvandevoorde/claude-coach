@@ -29,7 +29,11 @@ ENV NODE_ENV=production \
     COACH_NOTIFY_CHANNEL=webhook
 
 COPY package.json package-lock.json ./
-RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force
+# apk upgrade picks up Alpine fixes before the base image is rebuilt. Nothing runs npm at
+# runtime, and its bundled tar carries open CVEs, so it goes.
+RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force \
+ && apk upgrade --no-cache \
+ && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /root/.npm
 COPY --from=builder /app/dist ./dist
 COPY scheduling/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 RUN chmod +x /usr/local/bin/docker-entrypoint.sh \
